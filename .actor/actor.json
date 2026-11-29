@@ -1,0 +1,13 @@
+{
+  "actorSpecification": 1,
+  "name": "podcast-rss-episodes-mcp",
+  "title": "Podcast & RSS Episode Scraper (Zero Proxy, MCP Ready)",
+  "description": "Search podcasts via Apple iTunes Directory and parse RSS episode feeds, audio URLs, durations, and dates.",
+  "version": "1.0",
+  "dockerfile": "../Dockerfile",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  }
+}

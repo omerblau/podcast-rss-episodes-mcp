@@ -1,0 +1,46 @@
+{
+  "title": "Podcast & RSS Episode Scraper Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "mode": {
+      "title": "Mode",
+      "type": "string",
+      "description": "Choose 'search' to find podcasts or 'episodes' to extract episodes from an RSS feed.",
+      "editor": "select",
+      "enum": [
+        "search",
+        "episodes"
+      ],
+      "default": "search"
+    },
+    "query": {
+      "title": "Search Query",
+      "type": "string",
+      "description": "Podcast keyword to search (used in 'search' mode or to auto-locate a feed in 'episodes' mode).",
+      "editor": "textfield",
+      "default": "artificial intelligence"
+    },
+    "rssUrl": {
+      "title": "Podcast RSS Feed URL",
+      "type": "string",
+      "description": "Direct podcast RSS feed URL (used in 'episodes' mode).",
+      "editor": "textfield"
+    },
+    "country": {
+      "title": "Country Code",
+      "type": "string",
+      "description": "Two-letter Apple Podcasts storefront country code (e.g. us, gb).",
+      "editor": "textfield",
+      "default": "us"
+    },
+    "maxResults": {
+      "title": "Max Results",
+      "type": "integer",
+      "description": "Maximum podcasts or episodes to return (1 to 100).",
+      "default": 20,
+      "minimum": 1,
+      "maximum": 100
+    }
+  }
+}

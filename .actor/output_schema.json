@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Podcast & RSS Output",
+  "properties": {
+    "items": {
+      "type": "string",
+      "title": "Podcasts & Episodes Dataset",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

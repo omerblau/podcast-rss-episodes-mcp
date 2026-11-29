@@ -1,0 +1,14 @@
+{
+  "name": "podcast-rss-episodes-mcp",
+  "version": "1.0.0",
+  "description": "Podcast & RSS Episode Scraper MCP Actor (iTunes + RSS Feeds, Zero Proxy).",
+  "type": "module",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node --test test/podcast.test.js"
+  },
+  "dependencies": {
+    "apify": "^3.2.6"
+  }
+}

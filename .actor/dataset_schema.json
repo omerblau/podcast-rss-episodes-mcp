@@ -1,0 +1,48 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Overview",
+      "transformation": {
+        "fields": [
+          "type",
+          "title",
+          "author",
+          "feedUrl",
+          "audioUrl",
+          "publishedAt"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "type": {
+            "label": "Type",
+            "format": "text"
+          },
+          "title": {
+            "label": "Title",
+            "format": "text"
+          },
+          "author": {
+            "label": "Author / Host",
+            "format": "text"
+          },
+          "feedUrl": {
+            "label": "RSS Feed",
+            "format": "link"
+          },
+          "audioUrl": {
+            "label": "Audio URL",
+            "format": "link"
+          },
+          "publishedAt": {
+            "label": "Published",
+            "format": "date"
+          }
+        }
+      }
+    }
+  }
+}
