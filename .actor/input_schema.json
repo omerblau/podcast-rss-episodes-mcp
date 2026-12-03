@@ -12,14 +12,16 @@
         "search",
         "episodes"
       ],
-      "default": "search"
+      "default": "search",
+      "prefill": "search"
     },
     "query": {
       "title": "Search Query",
       "type": "string",
       "description": "Podcast keyword to search (used in 'search' mode or to auto-locate a feed in 'episodes' mode).",
       "editor": "textfield",
-      "default": "artificial intelligence"
+      "default": "artificial intelligence",
+      "prefill": "artificial intelligence"
     },
     "rssUrl": {
       "title": "Podcast RSS Feed URL",
@@ -32,7 +34,8 @@
       "type": "string",
       "description": "Two-letter Apple Podcasts storefront country code (e.g. us, gb).",
       "editor": "textfield",
-      "default": "us"
+      "default": "us",
+      "prefill": "us"
     },
     "maxResults": {
       "title": "Max Results",
@@ -40,7 +43,8 @@
       "description": "Maximum podcasts or episodes to return (1 to 100).",
       "default": 20,
       "minimum": 1,
-      "maximum": 100
+      "maximum": 100,
+      "prefill": 10
     }
   }
 }
